@@ -1,1 +1,1 @@
-- Result about various activation functions combinations
+- Results about various activation functions combinations
