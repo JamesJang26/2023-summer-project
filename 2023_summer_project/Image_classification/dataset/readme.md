@@ -4,4 +4,4 @@
 
 3. both train, test images are randomly extracted from kaggle dataset
    - human face: https://www.kaggle.com/datasets/ashwingupta3012/human-faces
-   - sports ball: https://www.kaggle.com/datasets/samuelcortinhas/sports-balls-multiclass-image-classification)
+   - sports ball: https://www.kaggle.com/datasets/samuelcortinhas/sports-balls-multiclass-image-classification
