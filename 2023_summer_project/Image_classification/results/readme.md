@@ -1,3 +1,3 @@
 - Results about various activation functions combinations
- - train loss over epochs
- - train accuracy over epochs
+ * train loss over epochs
+ * train accuracy over epochs
